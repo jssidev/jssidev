@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ⚡ JSSIDEV
+![JSSIDEV Banner](./assets/banner.gif)
 
 **🇬🇧 English** | [🇷🇺 Русский](README.ru.md)
 
