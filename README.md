@@ -3,34 +3,30 @@
 
 # ⚡ JSSIDEV
 
+**🇬🇧 English** | [🇷🇺 Русский](README.ru.md)
+
 ### Software Development • Web • Automation
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00BFFF&center=true&vCenter=true&width=435&lines=Hello%2C+World!;Learn.+Code.+Build.+Repeat.;Welcome+to+JSSIDEV!)
 
-[![Website](https://img.shields.io/badge/Website-JSSI.RU-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jssi.ru)
-[![Telegram](https://img.shields.io/badge/Telegram-JSSIRU-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/jssiru)
+[![Website](https://img.shields.io/badge/Website-JSSI.RU-00BFFF?style=for-the-badge)](https://jssi.ru)
+[![Telegram](https://img.shields.io/badge/Telegram-JSSIRU-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/jssiru)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me | Обо мне
+## 👨‍💻 About Me
 
-Разрабатываю веб-приложения, Telegram-ботов
-и инструменты автоматизации.
+I develop web applications, Telegram bots
+and automation tools.
 
-Изучаю современные технологии и развиваю
-собственные IT-проекты.
-
-- 🌐 Web Development
-- 🤖 Telegram Bots & Automation
-- 🖥️ Linux & Server Infrastructure
-- 📚 Continuous Learning
-- 🚀 Personal IT Projects
+I'm exploring modern technologies
+and building personal IT projects.
 
 ---
 
-## 💻 Tech Stack
+## 💻 Technologies I'm Working With and Learning
 
 ### Programming Languages
 
@@ -54,11 +50,11 @@
 
 | Project | Description |
 |---|---|
-| 🌐 JSSI.RU | Programming & Education |
-| 📚 JSSI Academy | Programming Courses |
-| 🛠️ JSSI Tools | Developer Tools |
-| 🛡️ ZONAX VPN | Subscription Management |
-| 🤖 Telegram Bots | Bots & Automation |
+| [JSSI.RU](https://jssi.ru) | Programming & Education |
+| JSSI Academy | Programming Courses |
+| JSSI Tools | Developer Tools |
+| ZONAX VPN | Subscription Management |
+| Telegram Bots | Bots & Automation |
 
 ---
 
@@ -66,11 +62,11 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jssidev&show_icons=true&theme=tokyonight&hide_border=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=jssidev&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jssidev&layout=compact&theme=tokyonight&hide_border=true)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jssidev&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=jssidev&theme=tokyonight&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=jssidev&theme=tokyonight&hide_border=true)
 
 </div>
 
@@ -86,15 +82,17 @@
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Contacts
+
+- Website: [JSSI.RU](https://jssi.ru)
+- Telegram: [@jssiru](https://t.me/jssiru)
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/JSSI.RU-Visit%20Website-00BFFF?style=for-the-badge)](https://jssi.ru)
-
-![Profile Views](https://komarev.com/ghpvc/?username=jssidev&color=blueviolet&style=flat-square)
+![Visitors](https://komarev.com/ghpvc/?username=jssidev&color=blueviolet)
 
 **Learn. Code. Build. Repeat.**
 
 </div>
+
 
